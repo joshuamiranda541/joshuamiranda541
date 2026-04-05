@@ -1,16 +1,30 @@
-## Hi there 👋
+👋 Joshua Miranda
 
-<!--
-**joshuamiranda541/joshuamiranda541** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Builder | AI Tools | E-commerce Automation
 
-Here are some ideas to get you started:
+I build tools that help people make smarter buying & selling decisions online — focused on flipping, profit tracking, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔥 Current Projects
+💰 ProfitFliper – AI-powered profit calculator for resellers
+📊 eProfit AI Tracker – tracks, analyzes, and optimizes flipping performance
+🔗 eBay + Stripe integrations
+🧠 Tech Stack
+React + TypeScript
+Swift (iOS)
+Supabase / Firebase
+Stripe / PayPal
+eBay APIs
+🌐 Live Project
+
+👉 https://profitfliper.com
+
+⚡ Focus
+Building real tools that generate income
+Automating e-commerce workflows
+Scaling AI-powered apps
+🤝 Open To
+Collaborations
+AI + e-commerce ideas
+SaaS growth
+
+💡 Not just coding — building things that make money.
